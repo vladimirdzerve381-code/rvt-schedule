@@ -2,7 +2,7 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-04 23:43",
+ "updated": "2026-12-05 00:00",
  "published_until": "2026-12-20",
  "bells": [
   {
@@ -373,14 +373,14 @@
     },
     {
      "num": 7,
-     "last": 8,
+     "last": 7,
      "start": "13:35",
-     "end": "15:00",
-     "subject": "Разработка простых алгоритмов (практика)",
-     "teacher": "Cīrulis Aigars",
-     "room": "352",
-     "count": 2,
-     "emoji": "👨‍💻",
+     "end": "14:15",
+     "subject": "Английский язык",
+     "teacher": "Batura Svetlana",
+     "room": "313",
+     "count": 1,
+     "emoji": "🇬🇧",
      "subs": []
     }
    ],
@@ -488,18 +488,6 @@
      "count": 1,
      "emoji": "🏃",
      "subs": []
-    },
-    {
-     "num": 9,
-     "last": 9,
-     "start": "15:05",
-     "end": "15:45",
-     "subject": "Информационные и коммуникационные технологии",
-     "teacher": "Motivāne Aina",
-     "room": "131",
-     "count": 1,
-     "emoji": "💻",
-     "subs": []
     }
    ],
    "shift": [],
@@ -559,18 +547,6 @@
      "count": 1,
      "emoji": "📘",
      "subs": []
-    },
-    {
-     "num": 8,
-     "last": 8,
-     "start": "14:20",
-     "end": "15:00",
-     "subject": "Английский язык",
-     "teacher": "Batura Svetlana",
-     "room": "313",
-     "count": 1,
-     "emoji": "🇬🇧",
-     "subs": []
     }
    ],
    "shift": [],
@@ -584,15 +560,27 @@
    "off": null,
    "blocks": [
     {
-     "num": 3,
+     "num": 1,
      "last": 4,
-     "start": "10:10",
+     "start": "08:30",
      "end": "11:35",
      "subject": "Разработка простых алгоритмов (практика)",
      "teacher": "Cīrulis Aigars",
      "room": "131",
-     "count": 2,
+     "count": 4,
      "emoji": "👨‍💻",
+     "subs": []
+    },
+    {
+     "num": 5,
+     "last": 5,
+     "start": "12:05",
+     "end": "12:45",
+     "subject": "Основные процессы и виды работ в ИКТ",
+     "teacher": "Sabanska Olga",
+     "room": "354",
+     "count": 1,
+     "emoji": "🖥",
      "subs": []
     },
     {
@@ -602,7 +590,7 @@
      "end": "13:30",
      "subject": "Классный час",
      "teacher": "Dīriņa Mārīte",
-     "room": "236",
+     "room": "132",
      "count": 1,
      "emoji": "🏫",
      "subs": []
@@ -837,6 +825,53 @@
      "room": "137",
      "count": 1,
      "emoji": "📘",
+     "subs": []
+    }
+   ],
+   "shift": [],
+   "checked": null,
+   "subs": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Пятница, 18 декабря",
+   "weekday": 4,
+   "off": null,
+   "blocks": [
+    {
+     "num": 1,
+     "last": 4,
+     "start": "08:30",
+     "end": "11:35",
+     "subject": "Разработка простых алгоритмов (практика)",
+     "teacher": "Cīrulis Aigars",
+     "room": "131",
+     "count": 4,
+     "emoji": "👨‍💻",
+     "subs": []
+    },
+    {
+     "num": 5,
+     "last": 5,
+     "start": "12:05",
+     "end": "12:45",
+     "subject": "Основные процессы и виды работ в ИКТ",
+     "teacher": "Sabanska Olga",
+     "room": "354",
+     "count": 1,
+     "emoji": "🖥",
+     "subs": []
+    },
+    {
+     "num": 6,
+     "last": 6,
+     "start": "12:50",
+     "end": "13:30",
+     "subject": "Классный час",
+     "teacher": "Dīriņa Mārīte",
+     "room": "132",
+     "count": 1,
+     "emoji": "🏫",
      "subs": []
     }
    ],
