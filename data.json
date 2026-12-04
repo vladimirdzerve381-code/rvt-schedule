@@ -2,7 +2,7 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-04 13:42",
+ "updated": "2026-12-04 13:43",
  "published_until": "2026-12-13",
  "bells": [
   {
@@ -385,7 +385,7 @@
     }
    ],
    "shift": [],
-   "checked": "13:22",
+   "checked": "13:42",
    "subs": []
   },
   {
