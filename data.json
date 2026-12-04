@@ -2,7 +2,7 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-04 16:02",
+ "updated": "2026-12-04 16:22",
  "published_until": "2026-12-13",
  "bells": [
   {
@@ -318,7 +318,7 @@
     }
    ],
    "shift": [],
-   "checked": "16:02",
+   "checked": "16:22",
    "subs": []
   },
   {
@@ -385,7 +385,7 @@
     }
    ],
    "shift": [],
-   "checked": "16:02",
+   "checked": "16:22",
    "subs": []
   },
   {
@@ -567,7 +567,7 @@
      "end": "15:00",
      "subject": "Английский язык",
      "teacher": "Batura Svetlana",
-     "room": "Ekskursija",
+     "room": "313",
      "count": 1,
      "emoji": "🇬🇧",
      "subs": []
@@ -602,7 +602,7 @@
      "end": "13:30",
      "subject": "Классный час",
      "teacher": "Dīriņa Mārīte",
-     "room": "132",
+     "room": "236",
      "count": 1,
      "emoji": "🏫",
      "subs": []
