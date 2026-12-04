@@ -2,7 +2,7 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-04 13:22",
+ "updated": "2026-12-04 13:23",
  "published_until": "2026-12-13",
  "bells": [
   {
@@ -318,7 +318,7 @@
     }
    ],
    "shift": [],
-   "checked": "13:02",
+   "checked": "13:22",
    "subs": []
   },
   {
@@ -373,19 +373,19 @@
     },
     {
      "num": 7,
-     "last": 7,
+     "last": 8,
      "start": "13:35",
-     "end": "14:15",
-     "subject": "Английский язык",
-     "teacher": "Batura Svetlana",
-     "room": "313",
-     "count": 1,
-     "emoji": "🇬🇧",
+     "end": "15:00",
+     "subject": "Разработка простых алгоритмов (практика)",
+     "teacher": "Cīrulis Aigars",
+     "room": "352",
+     "count": 2,
+     "emoji": "👨‍💻",
      "subs": []
     }
    ],
    "shift": [],
-   "checked": "13:02",
+   "checked": "13:22",
    "subs": []
   },
   {
@@ -488,6 +488,18 @@
      "count": 1,
      "emoji": "🏃",
      "subs": []
+    },
+    {
+     "num": 9,
+     "last": 9,
+     "start": "15:05",
+     "end": "15:45",
+     "subject": "Информационные и коммуникационные технологии",
+     "teacher": "Motivāne Aina",
+     "room": "131",
+     "count": 1,
+     "emoji": "💻",
+     "subs": []
     }
    ],
    "shift": [],
@@ -547,6 +559,18 @@
      "count": 1,
      "emoji": "📘",
      "subs": []
+    },
+    {
+     "num": 8,
+     "last": 8,
+     "start": "14:20",
+     "end": "15:00",
+     "subject": "Английский язык",
+     "teacher": "Batura Svetlana",
+     "room": "Ekskursija",
+     "count": 1,
+     "emoji": "🇬🇧",
+     "subs": []
     }
    ],
    "shift": [],
@@ -560,27 +584,15 @@
    "off": null,
    "blocks": [
     {
-     "num": 1,
+     "num": 3,
      "last": 4,
-     "start": "08:30",
+     "start": "10:10",
      "end": "11:35",
      "subject": "Разработка простых алгоритмов (практика)",
      "teacher": "Cīrulis Aigars",
      "room": "131",
-     "count": 4,
+     "count": 2,
      "emoji": "👨‍💻",
-     "subs": []
-    },
-    {
-     "num": 5,
-     "last": 5,
-     "start": "12:05",
-     "end": "12:45",
-     "subject": "Основные процессы и виды работ в ИКТ",
-     "teacher": "Sabanska Olga",
-     "room": "354",
-     "count": 1,
-     "emoji": "🖥",
      "subs": []
     },
     {
