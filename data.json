@@ -2,7 +2,7 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-05 23:48",
+ "updated": "2026-12-06 00:00",
  "published_until": "2026-12-20",
  "bells": [
   {
@@ -899,6 +899,16 @@
      "subs": []
     }
    ],
+   "shift": [],
+   "checked": null,
+   "subs": []
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Суббота, 19 декабря",
+   "weekday": 5,
+   "off": "Выходной",
+   "blocks": [],
    "shift": [],
    "checked": null,
    "subs": []
