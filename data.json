@@ -2,7 +2,7 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-07 14:10",
+ "updated": "2026-12-07 14:30",
  "published_until": "2026-12-20",
  "bells": [
   {
@@ -106,7 +106,7 @@
     }
    ],
    "shift": [],
-   "checked": "14:10",
+   "checked": "14:30",
    "subs": []
   },
   {
@@ -126,23 +126,6 @@
      "count": 2,
      "emoji": "🔧",
      "subs": []
-    },
-    {
-     "num": 3,
-     "last": 3,
-     "start": "10:10",
-     "end": "10:50",
-     "subject": "Sabiedrības un cilvēka drošība",
-     "teacher": "Rekšņa Anita",
-     "room": "137",
-     "count": 1,
-     "emoji": "📘",
-     "subs": [
-      {
-       "kind": "change",
-       "text": "⚠️ Замена: Sabiedrības un cilvēka drošība - (Anita Rekšņa)"
-      }
-     ]
     },
     {
      "num": 4,
@@ -181,12 +164,14 @@
      "subs": []
     }
    ],
-   "shift": [],
-   "checked": "14:10",
+   "shift": [
+    "🪟 Окно: 10:10–10:50 (нет 3-го урока)"
+   ],
+   "checked": "14:30",
    "subs": [
     {
-     "kind": "change",
-     "text": "3-й урок: Sabiedrības un cilvēka drošība - (Anita Rekšņa)",
+     "kind": "cancel",
+     "text": "(3)-й урок: Sabiedrības un cilvēka drošība - Anita Rekšņa, отменён",
      "nums": [
       3
      ]
