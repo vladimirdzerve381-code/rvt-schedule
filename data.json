@@ -2,7 +2,7 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-08 19:07",
+ "updated": "2026-12-08 19:27",
  "published_until": "2026-12-20",
  "bells": [
   {
@@ -167,7 +167,7 @@
    "shift": [
     "🪟 Окно: 10:10–10:50 (нет 3-го урока)"
    ],
-   "checked": "19:07",
+   "checked": "19:27",
    "subs": [
     {
      "kind": "cancel",
@@ -222,7 +222,7 @@
     }
    ],
    "shift": [],
-   "checked": "19:07",
+   "checked": "19:27",
    "subs": []
   },
   {
