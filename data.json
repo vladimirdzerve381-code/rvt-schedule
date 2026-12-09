@@ -2,7 +2,7 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-09 07:32",
+ "updated": "2026-12-09 07:50",
  "published_until": "2026-12-20",
  "bells": [
   {
@@ -224,7 +224,7 @@
     }
    ],
    "shift": [],
-   "checked": "07:32",
+   "checked": null,
    "subs": []
   },
   {
@@ -279,12 +279,7 @@
      "room": "137",
      "count": 1,
      "emoji": "📘",
-     "subs": [
-      {
-       "kind": "change",
-       "text": "⚠️ Замена: Sabiedrības un cilvēka drošība - (Anita Rekšņa)"
-      }
-     ]
+     "subs": []
     },
     {
      "num": 8,
@@ -300,16 +295,8 @@
     }
    ],
    "shift": [],
-   "checked": "07:32",
-   "subs": [
-    {
-     "kind": "change",
-     "text": "7-й урок: Sabiedrības un cilvēka drošība - (Anita Rekšņa)",
-     "nums": [
-      7
-     ]
-    }
-   ]
+   "checked": null,
+   "subs": []
   },
   {
    "date": "2026-12-11",
