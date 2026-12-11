@@ -2,7 +2,7 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-12 00:45",
+ "updated": "2026-12-12 00:57",
  "published_until": "2026-12-20",
  "bells": [
   {
@@ -614,7 +614,7 @@
      "end": "13:30",
      "subject": "Классный час",
      "teacher": "Dīriņa Mārīte",
-     "room": "236",
+     "room": "132",
      "count": 1,
      "emoji": "🏫",
      "subs": []
