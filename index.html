@@ -79,6 +79,15 @@ nav button.on{background:var(--card2);color:var(--text);font-weight:700}
 .refresh svg{width:22px;height:22px}
 .refresh.spin svg{animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+.addhome{display:none;flex:0 0 auto;margin-top:6px;height:46px;padding:0 12px;border:0;border-radius:23px;background:var(--accent);color:#fff;font:inherit;font-size:13px;font-weight:600;cursor:pointer;align-items:center;white-space:nowrap}
+.top .btns{display:flex;gap:8px;align-items:flex-start}
+.num{flex:0 0 22px;color:var(--accent);font-weight:700;font-size:17px;text-align:center}
+.trow{display:flex;align-items:center;justify-content:space-between;width:100%;padding:16px;border:0;border-top:1px solid var(--line);background:none;color:var(--text);font:inherit;font-size:17px;cursor:pointer;text-align:left}
+.trow:first-child{border-top:0}
+.trow i{color:var(--muted);font-style:normal;font-size:22px}
+.back{border:0;background:var(--card);color:var(--accent);font:inherit;font-weight:600;padding:9px 14px;border-radius:16px;cursor:pointer;margin:10px 0 4px}
+.dayh{padding:10px 16px 4px;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.06em;border-top:1px solid var(--line)}
+.dayh:first-child{border-top:0}
 .stats{background:var(--card);border-radius:20px;padding:14px 16px;margin-top:16px}
 .stats b{font-weight:700}
 .stats div{margin-top:4px}
@@ -88,12 +97,15 @@ nav button.on{background:var(--card2);color:var(--text);font-weight:700}
 <body>
 <header>
   <div class="top">
-    <div>
+    <div style="min-width:0">
       <div class="brand">RVT</div>
       <h1 id="title">Расписание</h1>
       <div class="sub" id="subtitle">загрузка…</div>
     </div>
+    <div class="btns">
+    <button class="addhome" id="addhome">＋ На экран</button>
     <button class="refresh" id="refresh" aria-label="Обновить" title="Обновить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></button>
+    </div>
   </div>
 </header>
 <main id="view"></main>
@@ -101,6 +113,7 @@ nav button.on{background:var(--card2);color:var(--text);font-weight:700}
   <button data-tab="home" class="on"><span>🏠</span>Главная</button>
   <button data-tab="week"><span>🗓</span>Неделя</button>
   <button data-tab="subs"><span>🔄</span>Замены</button>
+  <button data-tab="teachers"><span>👩‍🏫</span>Учителя</button>
   <button data-tab="bells"><span>⏰</span>Звонки</button>
 </nav>
 <script>
@@ -146,7 +159,7 @@ nav button.on{background:var(--card2);color:var(--text);font-weight:700}
     if (b.room) det.push("🚪 " + esc(b.room));
     var extra = b.count > 1 ? " · " + b.count + " урока" : "";
     var subs = (b.subs || []).map(function (s) { return '<div class="badge ' + s.kind + '">' + esc(s.text) + "</div>"; }).join("<br>");
-    return '<div class="' + cls + '"><div class="time">' + b.start + "<span>" + b.end + '</span></div><div class="stripe"></div><div class="info"><div class="subject">' +
+    return '<div class="' + cls + '"><div class="num">' + (b.num == null ? "" : b.num) + '</div><div class="time">' + b.start + "<span>" + b.end + '</span></div><div class="stripe"></div><div class="info"><div class="subject">' +
       esc(b.emoji) + " " + esc(b.subject) + extra + '</div><div class="details">' + det.join(" · ") + "</div>" + subs + "</div></div>";
   }
   function notes(day) {
@@ -285,6 +298,39 @@ nav button.on{background:var(--card2);color:var(--text);font-weight:700}
     return h + '<div class="stamp">проверено в ' + d.checked + "</div>";
   }
 
+  var teacherId = null;
+  function viewTeachers() {
+    var list = DATA.teachers || [];
+    if (!list.length) return '<div class="empty">Список учителей пока недоступен.<br>Бот загрузит его в течение часа.</div>';
+    var t = list.filter(function (x) { return x.id === teacherId; })[0];
+    if (!t) {
+      teacherId = null;
+      return '<div class="list">' + list.map(function (x) { return '<button class="trow" data-tid="' + esc(x.id) + '"><span>' + esc(x.name) + "</span><i>›</i></button>"; }).join("") + "</div>";
+    }
+    var now = rigaNow(), dow = (new Date(now.date + "T12:00:00Z").getUTCDay() + 6) % 7, h = '<button class="back" id="tback">‹ Все учителя</button><h2 style="margin:8px 0">' + esc(t.name) + "</h2>";
+    var td = dayOf(now.date), todays = t.lessons.filter(function (l) { return l.day === dow; });
+    if (td && td.off) h += '<div class="note">🎉 Сегодня выходной: ' + esc(td.off) + "</div>";
+    else if (!todays.length) h += '<div class="note">Сегодня занятий в расписании нет</div>';
+    else {
+      var cur = todays.filter(function (l) { return now.min >= mins(l.start) && now.min < mins(l.end); })[0];
+      var nxt = todays.filter(function (l) { return mins(l.start) > now.min; })[0];
+      if (cur) h += '<div class="hero"><div class="tag">Сейчас</div><div class="name">' + (cur.room ? "каб. " + esc(cur.room) : "кабинет не указан") + '</div><div class="meta">' + esc(cur.subject) + " · " + esc(cur["class"]) + " · до " + cur.end + "</div></div>";
+      else if (nxt) h += '<div class="hero calm"><div class="tag">Дальше</div><div class="name">' + nxt.start + (nxt.room ? " · каб. " + esc(nxt.room) : "") + '</div><div class="meta">' + esc(nxt.subject) + " · " + esc(nxt["class"]) + "</div></div>";
+      else h += '<div class="note">На сегодня занятия закончились</div>';
+    }
+    var byDay = {}; t.lessons.forEach(function (l) { (byDay[l.day] = byDay[l.day] || []).push(l); });
+    var body = "";
+    for (var d = 0; d < 5; d++) {
+      if (!byDay[d]) continue;
+      body += '<div class="dayh">' + ["ПОНЕДЕЛЬНИК", "ВТОРНИК", "СРЕДА", "ЧЕТВЕРГ", "ПЯТНИЦА"][d] + "</div>";
+      byDay[d].forEach(function (l) {
+        var st = d === dow ? (now.min >= mins(l.end) ? "done" : now.min >= mins(l.start) ? "now" : "") : "";
+        body += '<div class="row' + (st ? " " + st : "") + '"><div class="num">' + (l.num == null ? "" : l.num) + '</div><div class="time">' + l.start + "<span>" + l.end + '</span></div><div class="stripe"></div><div class="info"><div class="subject">' + esc(l.subject) + '</div><div class="details">' + [esc(l["class"]), l.room ? "🚪 " + esc(l.room) : ""].filter(Boolean).join(" · ") + "</div></div></div>";
+      });
+    }
+    return h + (body ? '<div class="list">' + body + '</div><div class="stamp">по расписанию, замены не учтены</div>' : "");
+  }
+
   function viewBells() {
     var b = DATA.bells || [];
     if (!b.length) return '<div class="empty">Звонки пока недоступны</div>';
@@ -307,7 +353,7 @@ nav button.on{background:var(--card2);color:var(--text);font-weight:700}
     $("title").textContent = DATA["class"] + " · подгруппа " + DATA.group;
     var now = rigaNow();
     $("subtitle").textContent = (dayOf(now.date) || {title: now.date}).title;
-    var h = tab === "home" ? viewHome() : tab === "week" ? viewWeek() : tab === "subs" ? viewSubs() : viewBells();
+    var h = tab === "home" ? viewHome() : tab === "week" ? viewWeek() : tab === "subs" ? viewSubs() : tab === "teachers" ? viewTeachers() : viewBells();
     var age = (Date.parse(DATA.updated.replace(" ", "T") + ":00+02:00") || 0);
     var stale = age && (Date.now() - age) > 3 * 3600 * 1000;
     var loaded = loadedAt ? new Intl.DateTimeFormat("ru-RU", {timeZone: "Europe/Riga", hour: "2-digit", minute: "2-digit"}).format(loadedAt) : "";
@@ -325,6 +371,9 @@ nav button.on{background:var(--card2);color:var(--text);font-weight:700}
     window.scrollTo(0, 0); render();
   });
   $("view").addEventListener("click", function (e) {
+    var tr = e.target.closest(".trow");
+    if (tr) { teacherId = tr.getAttribute("data-tid"); window.scrollTo(0, 0); render(); return; }
+    if (e.target.closest("#tback")) { teacherId = null; render(); return; }
     var p = e.target.closest(".pill"); if (!p) return;
     if (p.parentNode.id === "weekpills") { weekDay = p.getAttribute("data-date"); weekPicked = true; } else { subsDay = p.getAttribute("data-date"); subsPicked = true; }
     render();
@@ -338,6 +387,13 @@ nav button.on{background:var(--card2);color:var(--text);font-weight:700}
       .then(function (j) { DATA = j; loadError = null; refreshFailed = false; loadedAt = new Date(); render(); })
       .catch(function (e) { if (DATA) refreshFailed = true; else loadError = e; render(); })
       .then(function () { setTimeout(function () { btn.classList.remove("spin"); }, Math.max(0, 600 - (Date.now() - started))); });
+  }
+  if (tg && tg.addToHomeScreen && tg.checkHomeScreenStatus) {
+    try {
+      tg.checkHomeScreenStatus(function (st) { if (st === "missed" || st === "unknown") $("addhome").style.display = "inline-flex"; });
+      $("addhome").addEventListener("click", function () { try { tg.addToHomeScreen(); } catch (e) {} });
+      if (tg.onEvent) tg.onEvent("homeScreenAdded", function () { $("addhome").style.display = "none"; });
+    } catch (e) {}
   }
   $("refresh").addEventListener("click", function () { load(true); });
   load();
