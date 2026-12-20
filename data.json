@@ -2,8 +2,8 @@
  "class": "DT1-1",
  "group": "1",
  "tz": "Europe/Riga",
- "updated": "2026-12-20 10:16",
- "published_until": "2026-12-20",
+ "updated": "2026-12-21 00:00",
+ "published_until": "2026-12-27",
  "bells": [
   {
    "num": 1,
@@ -2405,8 +2405,8 @@
  ],
  "days": [
   {
-   "date": "2026-12-14",
-   "title": "Понедельник, 14 декабря",
+   "date": "2026-12-21",
+   "title": "Понедельник, 21 декабря",
    "weekday": 0,
    "off": null,
    "blocks": [
@@ -2448,12 +2448,12 @@
     }
    ],
    "shift": [],
-   "checked": null,
+   "checked": "23:57",
    "subs": []
   },
   {
-   "date": "2026-12-15",
-   "title": "Вторник, 15 декабря",
+   "date": "2026-12-22",
+   "title": "Вторник, 22 декабря",
    "weekday": 1,
    "off": null,
    "blocks": [
@@ -2523,8 +2523,8 @@
    "subs": []
   },
   {
-   "date": "2026-12-16",
-   "title": "Среда, 16 декабря",
+   "date": "2026-12-23",
+   "title": "Среда, 23 декабря",
    "weekday": 2,
    "off": null,
    "blocks": [
@@ -2570,124 +2570,38 @@
    "subs": []
   },
   {
-   "date": "2026-12-17",
-   "title": "Четверг, 17 декабря",
+   "date": "2026-12-24",
+   "title": "Четверг, 24 декабря",
    "weekday": 3,
-   "off": null,
-   "blocks": [
-    {
-     "num": 1,
-     "last": 2,
-     "start": "08:30",
-     "end": "09:55",
-     "subject": "Основы технических работ в ИКТ (практика)",
-     "teacher": "Kudrins Jurijs",
-     "room": "241",
-     "count": 2,
-     "emoji": "🔧",
-     "subs": []
-    },
-    {
-     "num": 3,
-     "last": 4,
-     "start": "10:10",
-     "end": "11:35",
-     "subject": "Математика",
-     "teacher": "Zeikats Lourenss",
-     "room": "502",
-     "count": 2,
-     "emoji": "📐",
-     "subs": []
-    },
-    {
-     "num": 5,
-     "last": 6,
-     "start": "12:05",
-     "end": "13:30",
-     "subject": "Информационные и коммуникационные технологии",
-     "teacher": "Motivāne Aina",
-     "room": "131",
-     "count": 2,
-     "emoji": "💻",
-     "subs": []
-    },
-    {
-     "num": 7,
-     "last": 7,
-     "start": "13:35",
-     "end": "14:15",
-     "subject": "Sabiedrības un cilvēka drošība",
-     "teacher": "Rekšņa Anita",
-     "room": "137",
-     "count": 1,
-     "emoji": "📘",
-     "subs": []
-    },
-    {
-     "num": 8,
-     "last": 8,
-     "start": "14:20",
-     "end": "15:00",
-     "subject": "Английский язык",
-     "teacher": "Batura Svetlana",
-     "room": "313",
-     "count": 1,
-     "emoji": "🇬🇧",
-     "subs": []
-    }
-   ],
-   "shift": [],
-   "checked": null,
-   "subs": []
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Пятница, 18 декабря",
-   "weekday": 4,
-   "off": null,
-   "blocks": [
-    {
-     "num": 3,
-     "last": 4,
-     "start": "10:10",
-     "end": "11:35",
-     "subject": "Разработка простых алгоритмов (практика)",
-     "teacher": "Cīrulis Aigars",
-     "room": "131",
-     "count": 2,
-     "emoji": "👨‍💻",
-     "subs": []
-    },
-    {
-     "num": 6,
-     "last": 6,
-     "start": "12:50",
-     "end": "13:30",
-     "subject": "Классный час",
-     "teacher": "Dīriņa Mārīte",
-     "room": "132",
-     "count": 1,
-     "emoji": "🏫",
-     "subs": []
-    }
-   ],
-   "shift": [],
-   "checked": null,
-   "subs": []
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Суббота, 19 декабря",
-   "weekday": 5,
-   "off": "Выходной",
+   "off": "Рождественский сочельник",
    "blocks": [],
    "shift": [],
    "checked": null,
    "subs": []
   },
   {
-   "date": "2026-12-20",
-   "title": "Воскресенье, 20 декабря",
+   "date": "2026-12-25",
+   "title": "Пятница, 25 декабря",
+   "weekday": 4,
+   "off": "Рождество",
+   "blocks": [],
+   "shift": [],
+   "checked": null,
+   "subs": []
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Суббота, 26 декабря",
+   "weekday": 5,
+   "off": "Второй день Рождества",
+   "blocks": [],
+   "shift": [],
+   "checked": null,
+   "subs": []
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Воскресенье, 27 декабря",
    "weekday": 6,
    "off": "Выходной",
    "blocks": [],
